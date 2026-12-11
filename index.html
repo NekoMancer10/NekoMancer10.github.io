@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nekonect — free VPN for Android</title>
+<meta name="description" content="Nekonect is a free VPN client for Android. Free public proxies and Tor. No account, no server of our own, no analytics.">
+<style>
+  :root { --bg:#0a0e14; --card:#121821; --stroke:#1f2a36; --text:#e8eef5; --sub:#8b98a8; --cyan:#4fc3f7; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 22px 40px; }
+  .logo { display:flex; align-items:center; gap:14px; }
+  .mark { width:48px; height:48px; border-radius:50%; background:#1e6fd9; display:grid; place-items:center; }
+  h1 { font-size:34px; margin:0; letter-spacing:-.5px; }
+  .lead { font-size:19px; color:var(--sub); margin:18px 0 28px; }
+  .btn { display:inline-block; background:var(--cyan); color:#06111c; font-weight:600; padding:13px 24px; border-radius:26px; text-decoration:none; }
+  .btn.alt { background:transparent; color:var(--cyan); border:1px solid var(--cyan); margin-left:10px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:40px 0; }
+  .card { background:var(--card); border:1px solid var(--stroke); border-radius:16px; padding:18px; }
+  .card h3 { margin:0 0 6px; font-size:16px; }
+  .card p { margin:0; color:var(--sub); font-size:14.5px; }
+  h2 { font-size:20px; margin:36px 0 10px; }
+  p, li { color:var(--sub); }
+  code { background:var(--card); border:1px solid var(--stroke); border-radius:6px; padding:2px 6px; font-size:13px; word-break:break-all; color:var(--text); }
+  footer { color:var(--sub); font-size:13.5px; border-top:1px solid var(--stroke); margin-top:44px; padding-top:18px; }
+  a { color:var(--cyan); }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">
+    <div class="mark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M5.5 11.5 12 5l6.5 6.5"/></svg></div>
+    <h1>Nekonect</h1>
+  </div>
+  <p class="lead">A free VPN client for Android. It finds working free public proxies and routes your phone's traffic through them, or through the Tor network.</p>
+  <a class="btn" href="https://github.com/NekoMancer10/netup/releases/latest">Download APK</a>
+  <a class="btn alt" href="https://github.com/NekoMancer10/netup/blob/main/PRIVACY.md">Privacy policy</a>
+
+  <div class="grid">
+    <div class="card"><h3>No account</h3><p>No sign-up, no e-mail, no phone number.</p></div>
+    <div class="card"><h3>No server of ours</h3><p>Nekonect has nowhere to send your traffic or your IP address.</p></div>
+    <div class="card"><h3>No analytics</h3><p>No tracking or crash-reporting SDKs in the app.</p></div>
+    <div class="card"><h3>Signed updates</h3><p>Updates download inside the app through Tor and are checked by signature.</p></div>
+  </div>
+
+  <h2>Install</h2>
+  <ol>
+    <li>Download <b>Nekonect-&lt;version&gt;.apk</b> from the latest release on GitHub.</li>
+    <li>Open it on your phone and allow installing from your browser or file manager.</li>
+    <li>If Google Play Protect asks, choose <b>Scan app</b> or <b>More details → Install anyway</b>.</li>
+  </ol>
+  <p>Android 7.0 or newer. Signing certificate SHA-256:<br><code>b6:9e:e0:88:f7:9d:2b:3f:00:c5:cb:c4:a8:fa:ee:4c:18:7a:a5:f5:2e:cd:01:0d:06:4e:59:2a:d2:b4:89:b0</code></p>
+
+  <h2>Free proxies: what to know</h2>
+  <p>Free proxies are run by unknown third parties. They can see which sites you visit and the content of unencrypted (HTTP) pages. HTTPS content stays encrypted.</p>
+
+  <footer>Nekonect · <a href="https://github.com/NekoMancer10/netup">GitHub</a> · <a href="https://github.com/NekoMancer10/netup/blob/main/PRIVACY.md">Privacy</a> · Questions: open an issue on GitHub.</footer>
+</main>
+</body>
+</html>
